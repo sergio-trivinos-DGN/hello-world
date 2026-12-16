@@ -29,6 +29,3 @@ $cc hello-world.c
 ```console
 $.\hello-world
 ```
-
-
-best of luck
