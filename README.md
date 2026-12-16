@@ -30,6 +30,5 @@ $cc hello-world.c
 $.\hello-world
 ```
 
-
-
+Good luck!!
 
